@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+SQLAlchemy
+mysql-connector-python
+pandas
+python-dotenv
+bcrypt
+pydantic
+mysqlclient
+python-multipart
+openpyxl>=3.1.2
